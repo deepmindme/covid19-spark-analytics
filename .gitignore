@@ -1,0 +1,19 @@
+# датасет скачивается ноутбуком через git (см. README)
+data/
+
+# результаты Spark
+output/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# окружение
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
